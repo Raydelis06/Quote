@@ -182,3 +182,13 @@
     border-right-color: var(--border);
   }
 }
+
+/* Mis utilidades */
+.cellStyle{
+  border: 1px solid #ccc;
+  padding: 4px;
+  text-align: left;
+}
+.tableStyle{
+  
+}
